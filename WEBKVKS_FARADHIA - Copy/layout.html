@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title> BORANG MAKLUMAT </title>
+    <style>
+
+      body {
+background-color: white;
+font-family: Arial, sans-serif;
+      }
+
+      .borang-container {
+          border: 10px solid grey;
+          width: 500px;
+          padding: 5px;
+          margin: 20px auto;
+          text-align: left;
+       }
+       label{
+          display: block;
+          margin top:10px;
+       }
+       input[type="text"], select{
+           width: 100%:
+           padding: 5px;
+           margin-top: 5px;
+       }
+
+        h2{
+           text-align:center;
+        }
+
+</style>
+</body>
+<h2 style="text-align:center;">
+       Borang Maklumat Pelajar <br>
+       Kolej Vokasional Merah
+</h2>
+
+     <div class="borang-container">
+        <form action="#" method="post">
+          <label>Nama:</label>
+          <input type="text" name="nama" required>
+           
+           <label>Angka Giliran:</label>
+            <input type="text" name="Angka Giliran" required>
+
+            <label>Kelas:</label>
+            <input type="text" name="Kelas" required>
+
+            <label>Email:</label>
+            <input type="text" name="Email" required>
+
+    <tr>
+  <td colspan="2">
+    <div class="form-group">
+      <label><strong>Jantina</strong></label><br>
+      <input type="radio" name="gelaran" value="Lelaki"> Lelaki<br>
+      <input type="radio" name="gelaran" value="Perempuan"> Perempuan
+    </div>
+  </td>
+</tr>
+            <br><br>
+            <div class="buttons">
+      <button type="submit">Hantar</button>
+    </div>
+        </form>
+    </div>
+
+</body>
+</html>
+
+

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>BORANG PENYERTAAN</title>
+	<style>
+		body {
+           background-color: #ffffff;
+           font-family: Arial, sans-serif;
+        }
+        .borang-container {
+           border: 3px solid black;
+           padding: 20px;
+           width: 350px;
+           margin: auto;
+        }
+        label {
+           display: block;
+           margin-top: 10px;
+        }
+        input[type="text"], select {
+           width: 100%;
+           padding: 5px;
+           margin-top: 5px;
+        }
+        input[type="submit"], input[type="reset"] {
+           margin-top: 15px;
+           padding: 8px 20px;
+        }
+        h2 {
+           text-align: center;
+        }
+        .logo {
+           display: block;
+           margin: auto;
+           width: 300px;
+        }
+    </style>
+</head>
+
+<center>	
+    <img src="logokv.png" width="500">
+</center>
+<h2 style="text-align:center;">
+	Borang Penyertaan Kursus Jangka Pendek<br>
+    Kolej Vokasional Kuala Selangor
+</h2>
+
+    <div class="borang-container">
+        <form action="#" method="post">
+          <label>Nama:</label>
+          <input type="text" name="nama" required>
+           
+           <label>Nombor Kad Pengenalan:</label>
+            <input type="text" name="nokp" required>
+
+            <label>Pilih sesi kursus:</label>
+            <select name="kursus" required>
+                <option value="6 Januari 2024">6 Januari 2024</option>
+                <option value="15 Mac 2024">15 Mac 2024</option>
+                <option value="10 Julai 2024">10 Julai 2024</option>
+            </select>
+
+            <br><br>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </form>
+    </div>
+
+</body>
+</html>

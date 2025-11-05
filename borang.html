@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Borang Pembayaran</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      border: 3px solid black;
+      padding: 20px;
+      width: 700px;
+      margin: auto;
+      border-radius: 15px;
+    }
+    h1 {
+      font-size: 24px;
+    }
+    h2 {
+      font-size: 20px;
+    }
+    table {
+      margin-left: 50px;
+      margin-top: 20px;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="date"],
+    select {
+      width: 200px;
+    }
+    .form-group {
+      border: 1px solid gray;
+      width: 200px;
+      padding: 5px;
+      margin-bottom: 10px;
+    }
+    .form-group label {
+      font-weight: bold;
+    }
+    .buttons {
+      margin-top: 20px;
+      text-align: center;
+    }
+    button {
+      padding: 6px 15px;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1><strong>Borang Pembayaran</strong></h1>
+    <p>Sila isi setiap yang di bawah <strong>**</strong></p>
+
+    <div class="section">
+      <h2>Maklumat Pelanggan</h2>
+      <table>
+        <tr>
+          <td colspan="2">
+            <div class="form-group">
+              <label><strong>Gelaran</strong></label><br>
+              <input type="radio" name="gelaran" value="Encik"> Encik<br>
+              <input type="radio" name="gelaran" value="Puan"> Puan
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>Nama : <strong>**</strong></td>
+          <td><input type="text" name="nama"></td>
+        </tr>
+        <tr>
+          <td>Email : <strong>**</strong></td>
+          <td><input type="email" name="email"></td>
+        </tr>
+        <tr>
+          <td>Password : <strong>**</strong></td>
+          <td><input type="password" name="password"></td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2>Maklumat Pembayaran</h2>
+      <table>
+        <tr>
+          <td>Jenis Pembayaran : <strong>**</strong></td>
+          <td>
+            <select name="jenis_pembayaran">
+              <option value="">..sila pilih..</option>
+              <option value="kredit">Kad Kredit</option>
+              <option value="debit">Kad Debit</option>
+              <option value="online">Perbankan Online</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Nombor Kad : <strong>**</strong></td>
+          <td><input type="text" name="nombor_kad"></td>
+        </tr>
+        <tr>
+          <td>Tarikh Tamat : <strong>**</strong></td>
+          <td><input type="text" placeholder="dd/mm/yyyy"></td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="buttons">

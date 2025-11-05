@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AKUANKASUT</title>
+    <style type="text/css">
+        body {
+            background-color: #F0F0F0;
+            font-family: times;
+        }
+
+        table {
+            padding: 0px;
+            width: 550px;
+            background-color: white;
+        }
+
+        #navbar {
+            padding: 0px;
+            margin: 0px;
+            list-style-type: none;
+            text-align: center;
+        }
+
+        #navbar li {
+            display: inline-block;
+            margin: 2px;
+        }
+
+        li a {
+            padding: 10px 20px;
+            background-color: ghostwhite;
+            display: block;
+            text-decoration: none;
+            color: #000000;
+        }
+
+        li a:hover {
+            background: #000000;
+            color: white;
+        }
+
+        input, select {
+            padding: 10px;
+            width: 80%;
+            margin: 10px 0;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 10px 30px;
+            margin: 10px 30px;
+            background-color: ghostwhite;
+            border: none;
+            color: #000000;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #000000;
+            color: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2px;
+            background-color: #000000;
+            color: ghostwhite;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <table align="center">
+        <tr>
+            <td colspan="4" align="center">
+                <img src="logowhite.png" height="200px" width="200px">
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="4">
+                <ul id="navbar">
+                    <li><a href="utama.html">UTAMA</a></li>
+                    <li><a href="akuan.html">AKUAN</a></li>
+                    <li><a href="Login.html">LOG MASUK</a></li>
+                    <li><a href="collection.html">COLLECTION</a></li>
+                </ul>
+            </td>
+        </tr>
+
+        <!-- Borang -->
+        <tr>
+            <td colspan="4" align="center">
+                <form action="#" method="post">
+                    <input type="text" name="nama" placeholder="Nama"><br>
+                    <input type="text" name="email" placeholder="Email"><br>
+                    <input type="text" name="tarikh" placeholder="Tarikh Lahir"><br>
+                    <input type="password" name="kata_laluan" placeholder="Kata Laluan"><br>
+                    <select name="jantina">
+                        <option value="Jantina">Sila pilih</option>
+                        <option value="Perempuan">Perempuan</option>
+                        <option value="Lelaki">Lelaki</option>
+                    </select><br>
+                    <button type="submit">Hantar</button>
+                </form>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="4">
+                <footer>
+                    <p>&copy; 2021</p>
+                </footer>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
